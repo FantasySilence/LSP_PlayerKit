@@ -14,8 +14,8 @@ import ast
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parents[1] / "src" / "lspkit" / "tools"
-TOOL_IDS = ("pearl", "border", "material", "puppet")
-# 检查范围：tools/ 下的四个业务工具目录；slime 与 _template 不在本次清单内。
+TOOL_IDS = ("pearl", "border", "material", "puppet", "slime")
+# 检查范围：tools/ 下的五个业务工具目录；_template 不在本次清单内。
 
 
 def _imports(path: Path) -> set[str]:
