@@ -4,7 +4,7 @@
 > 计算与配置全部在本地完成，不联网、不上传。 \
 > 最新版本可从 [百度网盘](https://pan.baidu.com/s/1V3FcoPrWUt3bGQZ-vHqBZg?pwd=1234) 下载（提取码 `1234`）。 😘😘😘
 
-[English](docs/README.en.md) · [新增工具说明](ADDING_A_TOOL.md)
+[English](docs/README.en.md) · [添加新工具](docs/tutorial.md)
 
 ## 目录
 

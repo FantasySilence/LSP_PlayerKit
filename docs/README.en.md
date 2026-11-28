@@ -4,7 +4,7 @@
 > Everything runs locally — no network, no uploads. \
 > Download the latest build from [Baidu Netdisk](https://pan.baidu.com/s/1V3FcoPrWUt3bGQZ-vHqBZg?pwd=1234) (code `1234`). 😘😘😘
 
-[简体中文](../README.md) · [Adding a tool](ADDING_A_TOOL.en.md)
+[简体中文](../README.md) · [Adding a tool](tutorial.en.md)
 
 ## Contents
 

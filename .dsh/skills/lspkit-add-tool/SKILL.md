@@ -6,7 +6,7 @@ whenToUse: 用户要新增工具，或给工具加动作、设置项、结果列
 
 # LSP_PlayerKit 新工具接入
 
-本 skill 是一份**可执行清单**：照着做能把一个工具从零接到左轨、设置抽屉、结果表与测试里，并跑通构建与自检。完整教程是仓库根的 `ADDING_A_TOOL.md`（较细但部分内容滞后于代码）；两者冲突时以代码与本 skill 为准。
+本 skill 是一份**可执行清单**：照着做能把一个工具从零接到左轨、设置抽屉、结果表与测试里，并跑通构建与自检。完整分步教程（已按当前代码校正）在 `references/full-tutorial.md`；仓库根的 `ADDING_A_TOOL.md` 是较早的同源版本，冲突时以本 skill 为准。
 
 所有路径相对仓库根 `D:\GitsProject\LSP_PlayerKit`。Python 只用仓库内 `.venv`（3.9.7）。
 
@@ -14,7 +14,9 @@ whenToUse: 用户要新增工具，或给工具加动作、设置项、结果列
 
 | 目的 | 位置 |
 |---|---|
-| 完整分步教程（含 View.vue 示例） | `ADDING_A_TOOL.md` |
+| skill 使用指南（计算器 `calc` 示例） | `docs/tutorial.md`（英文：`docs/tutorial.en.md`） |
+| 完整分步教程（计算器 `calc`，含完整代码） | `references/full-tutorial.md` |
+| 仓库根的同源旧教程 | `ADDING_A_TOOL.md` |
 | 后端脚手架 | `src/lspkit/tools/_template/` |
 | 最小工具示例 | `src/lspkit/tools/border/` |
 | 多清单 + 文件导入 + 弹窗 | `src/lspkit/tools/material/` |
@@ -144,6 +146,7 @@ cd web; npm run build; cd ..
 
 ## 6. 按需加载的参考
 
+- `references/full-tutorial.md`：以 `calc` 为例的完整分步教程（后端、前端、i18n、测试、验证）。
 - `references/backend-wiring.md`：后端各文件的完整骨架、注册、参数校验、错误码、注释风格。
 - `references/frontend-wiring.md`：`View.vue` 骨架、DataTable、设置读取/监听、i18n、图标、样式约定。
 - `references/testing-and-verification.md`：要改的测试、契约测试写法、自检脚本输出、冒烟与常见失败。

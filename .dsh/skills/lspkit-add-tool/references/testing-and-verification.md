@@ -37,7 +37,7 @@ def test_app_state_lists_tools(api):
     result = api.app_state()
     assert result["ok"] is True
     ids = [tool["id"] for tool in result["data"]["tools"]]
-    assert ids == ["pearl", "border", "material", "puppet", "calc", "slime"]
+    assert ids == ["pearl", "border", "material", "puppet", "slime", "calc"]
 ```
 
 **顺序必须等于 `manifest.order` 升序**，不是注册顺序。新工具 `order` 决定插入位置。
